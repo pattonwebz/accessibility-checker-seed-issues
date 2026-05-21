@@ -7,7 +7,7 @@
 
 declare( strict_types=1 );
 
-namespace EqualizeDigital\AccessibilityCheckerSeedIssues\SeedIssues;
+namespace PattonWebz\AccessibilityCheckerSeedIssues\SeedIssues;
 
 use EqualizeDigital\AccessibilityChecker\WPCLI\Command\CLICommandInterface;
 use WP_CLI\ExitException;
