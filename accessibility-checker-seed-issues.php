@@ -1,16 +1,16 @@
 <?php
 /**
  * Plugin Name:       Accessibility Checker — Seed Issues
- * Plugin URI:        https://equalizedigital.com
+ * Plugin URI:        https://www.pattonwebz.com
  * Description:       WP-CLI command to seed synthetic accessibility issues for local/staging testing. Requires Accessibility Checker (free) and WP-CLI.
  * Version:           1.0.0
  * Author:            Equalize Digital
- * Author URI:        https://equalizedigital.com
+ * Author URI:        https://www.pattonwebz.com
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       accessibility-checker-seed-issues
  * Requires at least: 6.4
- * Requires PHP:      8.0
+ * Requires PHP:      7.4
  * Requires Plugins:  accessibility-checker
  *
  * @package AccessibilityCheckerSeedIssues
@@ -18,7 +18,7 @@
 
 declare( strict_types=1 );
 
-namespace EqualizeDigital\AccessibilityCheckerSeedIssues;
+namespace PattonWebz\AccessibilityCheckerSeedIssues;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -64,10 +64,10 @@ function check_hard_dependencies(): array {
 	$errors = [];
 
 	// 1. PHP version.
-	if ( version_compare( PHP_VERSION, '8.0', '<' ) ) {
+	if ( version_compare( PHP_VERSION, '7.4', '<' ) ) {
 		$errors[] = sprintf(
 			/* translators: %s: current PHP version */
-			__( 'PHP 8.0 or higher is required. You are running PHP %s.', 'accessibility-checker-seed-issues' ),
+			__( 'PHP 7.4 or higher is required. You are running PHP %s.', 'accessibility-checker-seed-issues' ),
 			PHP_VERSION
 		);
 	}
